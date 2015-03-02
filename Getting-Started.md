@@ -62,14 +62,20 @@ arte = new Arte('.editor', {
 
 ### Events
 
-- [`arte.on("event"[, callback]);`](events-on)
-- [`arte.off("event"[, callback]);`](events-off)
-- [`arte.trigger("event");`](events-trigger)
+All events are editor wide and doesn't relate to the element current selection.
+
+- [`arte.on("event", callback);`](events-on): set an event handler on the editor
+- [`arte.off("event"[, callback]);`](events-off): unset an event handler on the editor
+- [`arte.trigger("event");`](events-trigger): trigger an editor event
 
 #### Specific events
 
-- [`arte.click( [callback] );`](events-click)
-- [`arte.select( [callback] );`](events-select)
+You can find the following available events on ArteJS:
+
+- [`arte.click();`](events-click): trigger a click event
+- [`arte.click( callback );`](events-click): sets a click event handler
+- [`arte.select();`](events-select): trigger a click event
+- [`arte.select( [callback] );`](events-select): sets a select event handler 
 - ... 
 
 ====
