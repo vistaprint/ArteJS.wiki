@@ -50,6 +50,8 @@ arte = new Arte('.editor', {
 });
 ```
 
+====
+
 ## Calling methods
 
 ### Events
@@ -62,6 +64,8 @@ arte = new Arte('.editor', {
 
 - [`arte.click( [callback] );`](events/click)
 - ... 
+
+----
 
 ### State methods
 
