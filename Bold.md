@@ -2,12 +2,12 @@ Makes the selected text bold.
 
 ### Selection
 
-To determine whether the selected text is composed entirely of bold text:
+#### Determine whether the selected text is composed entirely of bold text:
 ```
-arte.state("bold");
+arte.state("bold"); // boolean
 ```
 
-To make the currently selected text bold:
+#### Make the currently selected text bold:
 ```
 arte.state("bold", true);
 ```
@@ -17,7 +17,7 @@ As a syntactical shortcut, the following can be used as well:
 arte.bold(true);
 ```
 
-To remove bold text from the current selection:
+#### Remove bold text from the current selection:
 ```
 arte.state("bold", false);
 ```
@@ -27,7 +27,7 @@ As a syntactical shortcut, the following can be used as well:
 arte.bold(false);
 ```
 
-The following method will toggle bold on a selection.
+#### Toggle bold on the current selection
 ```
 arte.bold();
 ```
