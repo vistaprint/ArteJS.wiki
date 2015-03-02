@@ -56,37 +56,37 @@ arte = new Arte('.editor', {
 
 ### Core methods
 
-- [`arte.html()`](core/html): Returns the html content of the current selection
-- [`arte.text()`](core/text): Returns the text content of the current selection
-- [`arte.destroy()`](core/destroy): Destroys the arte object and makes the element content non-editable
+- [`arte.html()`](core-html): Returns the html content of the current selection
+- [`arte.text()`](core-text): Returns the text content of the current selection
+- [`arte.destroy()`](core-destroy): Destroys the arte object and makes the element content non-editable
 
 ### Events
 
-- [`arte.on("event"[, callback]);`](events/on)
-- [`arte.off("event"[, callback]);`](events/off)
-- [`arte.trigger("event");`](events/trigger)
+- [`arte.on("event"[, callback]);`](events-on)
+- [`arte.off("event"[, callback]);`](events-off)
+- [`arte.trigger("event");`](events-trigger)
 
 #### Specific events
 
-- [`arte.click( [callback] );`](events/click)
-- [`arte.select( [callback] );`](events/select)
+- [`arte.click( [callback] );`](events-click)
+- [`arte.select( [callback] );`](events-select)
 - ... 
 
 ====
 
 ### State methods
 
-- [`arte.state()`](core/state)
-- [`arte.range()`](core/range)
+- [`arte.state()`](core-state)
+- [`arte.range()`](core-range)
 
 #### Specific state methods
 
-- [`arte.bold`](commands/bold)
-- [`arte.italic`](commands/italic)
-- [`arte.underline`](commands/underline)
-- [`arte.subscript`](commands/subscript)
-- [`arte.superscript`](commands/superscript)
-- [`arte.textAlign`](commands/textAlign)
+- [`arte.bold`](commands-bold)
+- [`arte.italic`](commands-italic)
+- [`arte.underline`](commands-underline)
+- [`arte.subscript`](commands-subscript)
+- [`arte.superscript`](commands-superscript)
+- [`arte.textAlign`](commands-textAlign)
 - ...
 
 ----
@@ -101,8 +101,8 @@ arte.all.text(); // returns the text value of the entire content regardless of t
 
 ### Available methods
 
-- [`arte.all.text`](core/all/text)
-- [`arte.all.html`](core/all/html)
+- [`arte.all.text`](core-all-text)
+- [`arte.all.html`](core-all-html)
 - ...
 
 ----
