@@ -96,14 +96,14 @@ You can find the following available events on ArteJS:
 - [`arte.superscript`](commands-superscript): toggles superscript style on the current selection
 - [`arte.textAlign()`](commands-textAlign): returns a text align style value for the current selection
 - [`arte.textAlign( value )`](commands-textAlign): sets a text align style value for the current selection
-- [`arte.font()`](commands-textAlign): returns the font family value for the current selection
-- [`arte.font( value )`](commands-textAlign): sets a font family value for the current selection
-- [`arte.size()`](commands-textAlign): returns a font size value for the current selection
-- [`arte.size( value )`](commands-textAlign): sets a font size value for the current selection
-- [`arte.color()`](commands-textAlign): returns a rgb color value for the current selection
-- [`arte.color( value )`](commands-textAlign): sets a valid CSS color value for the current selection
-- [`arte.bgcolor()`](commands-textAlign): returns a rgb background color value for the current selection
-- [`arte.bgcolor( value )`](commands-textAlign): sets a valid CSS color value for the current selection background
+- [`arte.font()`](commands-font): returns the font family value for the current selection
+- [`arte.font( value )`](commands-font): sets a font family value for the current selection
+- [`arte.size()`](commands-size): returns a font size value for the current selection
+- [`arte.size( value )`](commands-size): sets a font size value for the current selection
+- [`arte.color()`](commands-color): returns a rgb color value for the current selection
+- [`arte.color( value )`](commands-color): sets a valid CSS color value for the current selection
+- [`arte.bgcolor()`](commands-bgcolor): returns a rgb background color value for the current selection
+- [`arte.bgcolor( value )`](commands-bgcolor): sets a valid CSS color value for the current selection background
 - ...
 
 ----
