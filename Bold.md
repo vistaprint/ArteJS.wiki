@@ -1,22 +1,5 @@
 Makes the selected text bold.
 
-
-```js
-arte.text() // extract the selection text
-arte.html() // extract the selection html
-arte.destroy() // transforms the element in a non editable tag, 
-```
-
-
-```js
-arte.state();
-// Returns:
-{
-  bold: false,
-  italic: false,
-  ...
-}
-
 ## Selection
 
 To determine whether the selected text is composed entirely of bold text:
