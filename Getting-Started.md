@@ -75,24 +75,35 @@ You can find the following available events on ArteJS:
 - [`arte.click();`](events-click): trigger a click event
 - [`arte.click( callback );`](events-click): sets a click event handler
 - [`arte.select();`](events-select): trigger a click event
-- [`arte.select( [callback] );`](events-select): sets a select event handler 
+- [`arte.select( callback );`](events-select): sets a select event handler 
 - ... 
 
 ====
 
 ### State methods
 
-- [`arte.state()`](core-state)
-- [`arte.range()`](core-range)
+- [`arte.state()`](core-state): returns an object with the current state of the object
+- [`arte.state('property')`](core-state): returns the value for the given state
+- [`arte.state('property', value)`](core-state): sets a value for the given state
+- [`arte.range()`](core-range): returns an object with the current selection range
 
 #### Specific state methods
 
-- [`arte.bold`](commands-bold)
-- [`arte.italic`](commands-italic)
-- [`arte.underline`](commands-underline)
-- [`arte.subscript`](commands-subscript)
-- [`arte.superscript`](commands-superscript)
-- [`arte.textAlign`](commands-textAlign)
+- [`arte.bold`](commands-bold): toggles bold style on the current selection
+- [`arte.italic`](commands-italic): toggles italic style on the current selection
+- [`arte.underline`](commands-underline): toggles underline style on the current selection
+- [`arte.subscript`](commands-subscript): toggles subscript style on the current selection
+- [`arte.superscript`](commands-superscript): toggles superscript style on the current selection
+- [`arte.textAlign()`](commands-textAlign): returns a text align style value for the current selection
+- [`arte.textAlign( value )`](commands-textAlign): sets a text align style value for the current selection
+- [`arte.font()`](commands-textAlign): returns the font family value for the current selection
+- [`arte.font( value )`](commands-textAlign): sets a font family value for the current selection
+- [`arte.size()`](commands-textAlign): returns a font size value for the current selection
+- [`arte.size( value )`](commands-textAlign): sets a font size value for the current selection
+- [`arte.color()`](commands-textAlign): returns a rgb color value for the current selection
+- [`arte.color( value )`](commands-textAlign): sets a valid CSS color value for the current selection
+- [`arte.bgcolor()`](commands-textAlign): returns a rgb background color value for the current selection
+- [`arte.bgcolor( value )`](commands-textAlign): sets a valid CSS color value for the current selection background
 - ...
 
 ----
