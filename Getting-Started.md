@@ -50,9 +50,15 @@ arte = new Arte('.editor', {
 });
 ```
 
-====
+----
 
 ## Calling methods
+
+### Core methods
+
+- [`arte.html()`](core/html): Returns the html content of the current selection
+- [`arte.text()`](core/text): Returns the text content of the current selection
+- [`arte.destroy()`](core/destroy): Destroys the arte object and makes the element content non-editable
 
 ### Events
 
@@ -63,14 +69,15 @@ arte = new Arte('.editor', {
 #### Specific events
 
 - [`arte.click( [callback] );`](events/click)
+- [`arte.select( [callback] );`](events/select)
 - ... 
 
-----
+====
 
 ### State methods
 
-- [`arte.state()`](commands/state)
-- [`arte.range()`](commands/range)
+- [`arte.state()`](core/state)
+- [`arte.range()`](core/range)
 
 #### Specific state methods
 
@@ -80,4 +87,24 @@ arte = new Arte('.editor', {
 - [`arte.subscript`](commands/subscript)
 - [`arte.superscript`](commands/superscript)
 - [`arte.textAlign`](commands/textAlign)
+- ...
 
+----
+
+## All content related methods
+
+You can call methods related to the entire Arte content, regardless of the current selection using the `all` property.
+
+```js
+arte.all.text(); // returns the text value of the entire content regardless of the selected text
+```
+
+### Available methods
+
+- [`arte.all.text`](core/all/text)
+- [`arte.all.html`](core/all/html)
+- ...
+
+----
+
+## 
