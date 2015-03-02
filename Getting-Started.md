@@ -49,3 +49,31 @@ arte = new Arte('.editor', {
   placeholder: "Start something..."
 });
 ```
+
+## Calling methods
+
+### Events
+
+- [`arte.on("event"[, callback]);`](events/on)
+- [`arte.off("event"[, callback]);`](events/off)
+- [`arte.trigger("event");`](events/trigger)
+
+#### Specific events
+
+- [`arte.click( [callback] );`](events/click)
+- ... 
+
+### State methods
+
+- [`arte.state()`](commands/state)
+- [`arte.range()`](commands/range)
+
+#### Specific state methods
+
+- [`arte.bold`](commands/bold)
+- [`arte.italic`](commands/italic)
+- [`arte.underline`](commands/underline)
+- [`arte.subscript`](commands/subscript)
+- [`arte.superscript`](commands/superscript)
+- [`arte.textAlign`](commands/textAlign)
+
