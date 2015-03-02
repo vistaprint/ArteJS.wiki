@@ -2,6 +2,8 @@ Makes the selected text bold.
 
 ### Selection
 
+
+
 #### Determine whether the selected text is composed entirely of bold text:
 ```
 arte.state("bold"); // boolean
