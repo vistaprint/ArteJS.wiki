@@ -29,7 +29,9 @@ arte.bold(false);
 
 The following method will toggle bold on a selection.
 ```
-arte.bold(); // equivalent of arte.state("bold", !arte.state("bold"));
+arte.bold();
 ```
+
+This is functionally equivalent to using `arte.state("bold", !arte.state("bold"));`
 
 *Note:* When toggling bold using the above method in a run of text that contains bolded and unbolded text, it will first set all text to bold, then function as expected on all subsequent toggles.
