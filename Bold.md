@@ -1,3 +1,6 @@
+Makes the selected text bold.
+
+
 ```js
 arte.text() // extract the selection text
 arte.html() // extract the selection html
@@ -14,17 +17,36 @@ arte.state();
   ...
 }
 
-arte.state("bold"); // returns bold state of selection
-arte.state("bold", true); // make selection bold
-arte.state("bold", false); // unbold selection
+## Selection
 
-arte.bold(true); // abstraction for arte.state("bold", true);
+To determine whether the selected text is composed entirely of bold text:
+```
+arte.state("bold");
+```
+
+To make the currently selected text bold:
+```
+arte.state("bold", true);
+```
+
+As a syntactical shortcut, the following can be used as well:
+```
+arte.bold(true);
+```
+
+To remove bold text from the current selection:
+```
+arte.state("bold", false);
+```
+
+As a syntactical shortcut, the following can be used as well:
+```
+arte.bold(false);
+```
+
+The following method will toggle bold on a selection.
+```
 arte.bold(); // equivalent of arte.state("bold", !arte.state("bold"));
 ```
 
-Dealing with the entire content
-
-```js
-arte.all.text();
-arte.all.html();
-arte.all.state();
+*Note:* When toggling bold using the above method in a run of text that contains bolded and unbolded text, it will first set all text to bold, then function as expected on all subsequent toggles.
